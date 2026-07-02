@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>booksky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+       <h1> BOOKSKY</h1>
+    </div>
+    <button onclick="createclick()" class="create">create new</button>
+    <div class="container">
+        <div class="list">
+    
+    </div>
+        <div class="background"></div>
+        <div class="popup">
+            <label>Book title:</label>
+            <input class="title" onchange="titleword()" type="text" placeholder="type your title"><br>
+            <label>Book Author:</label>
+            <input class="author" type="text" placeholder="Author Name"><br>
+            <label>Book Details:</label>
+            <input class="details" type="text" placeholder="Details"><br>
+            <button class="save" onclick="saveData()">SAVE</button>
+            <button class="cancel" onclick="cancelpopup()">cancel</button>
+            
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
